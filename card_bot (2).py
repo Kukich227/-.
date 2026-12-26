@@ -23,8 +23,8 @@ import urllib.request, urllib.error
 from datetime import datetime, timezone
 
 # ───────────────────────── НАСТРОЙКИ ─────────────────────────
-TOKEN = os.getenv("BOT_TOKEN") or "9139070725:AAHt5BNLIa2ZIVdZR2uAU6yIRsVP3NTneSU"
-OWNER_ID = 7723458412
+TOKEN = os.getenv("BOT_TOKEN") or "9137794108:AAEmRu0DGymTjQRWRc0Br61kMhszk5aCQg0"
+OWNER_ID = 296741724
 DB_PATH = os.getenv("DB_PATH") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "cards.db")
 
 START_COINS = 2000
